@@ -1,0 +1,13 @@
+name: Print Date and Time
+
+on: push
+
+jobs:
+  show-date=time:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print current date and time
+      run: |
+        echo "The current dand and time is 
+        date
